@@ -1,0 +1,15 @@
+/* Tambahkan ini di paling bawah index.css */
+
+#root {
+  width: 100%;            /* Paksa aplikasi memenuhi lebar layar */
+  min-height: 100vh;      /* Paksa tinggi minimal setinggi layar */
+  display: flex;          
+  flex-direction: column;
+}
+
+/* Pastikan body tidak ada margin aneh */
+body {
+  margin: 0;
+  width: 100%;
+  overflow-x: hidden; /* Hilangkan scroll samping jika ada */
+}
